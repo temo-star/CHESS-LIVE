@@ -47,6 +47,7 @@ Backpropagation:
 
 It goes back and updates each move's value. Every time it updates, it is more likely to choose moves with higher scores and disregards moves that are barely visited/have low scores.
 
-
+EXTRA POINTS
+The biggets imporvemnt to the AIs was incroporating piece square tables. Without them the king would wander early in the game and the knights would be on the rim. This addition let the AI know that the pieces are stronger in certain positions.
 disregards low scores/ones that haven't been visited.
 
