@@ -50,4 +50,3 @@ It goes back and updates each move's value. Every time it updates, it is more li
 
 disregards low scores/ones that haven't been visited.
 
-Only spelling, punctuation and grammar corrected. No words or ideas added, and both Backpropagation sections kept.
