@@ -17,6 +17,7 @@ import numpy as np
 
 
 
+
 difficulty = 1000
 
 MOBILITY_WEIGHTS = {
@@ -72,9 +73,7 @@ class AiMode(ApplicationState):
     def run(self, b):
         move_next_page(b)
 
-class BattleMode(ApplicationState):
-    def run(self, b):
-        move_next_page(b)
+
 
 class GameEngineRouter:
     def __init__(self, window):
@@ -82,7 +81,7 @@ class GameEngineRouter:
         self.state_map = {
             "Player v Player": PvPMode,
             "Player v AI":     AiMode,
-            "BattleMode":    BattleMode,
+           
             
         }
 
@@ -169,7 +168,7 @@ Title.pack(pady=0)
 Intro = tk.Label(window, text="Pick your mode", font=("Courier New", 24, "bold"), fg="black", bg="#324A66")
 Intro.pack(pady = 20)
 
-buttons = ("Player v Player", "Player v AI", "BattleMode") # dynamic OOP, used to create menu options  - A level feature
+buttons = ("Player v Player", "Player v AI", ) # dynamic OOP, used to create menu options  - A level feature
 class Modes:
     def __init__(self, text, router_instance):
         self.text = text
